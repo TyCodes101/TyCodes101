@@ -2,15 +2,15 @@
 
 **Full-stack developer in Columbus, Ohio** · [Portfolio](https://tylercox.dev) · [LinkedIn](https://www.linkedin.com/in/tyler-cox-53b886406/) · [Email](mailto:cox.1644@osu.edu)
 
-I build and maintain client websites at **BlueCozmos** and study Computer Science and Engineering at **The Ohio State University**. I graduate in May 2027.
+Hey, I'm Tyler. I build websites for clients at **BlueCozmos** while I finish my Computer Science and Engineering degree at **Ohio State**. I graduate in May 2027.
 
-I'm looking for **full-stack or backend engineering roles** in Central Ohio or remotely in the U.S. I'm available for paid part-time work in January 2027 and full-time work in May 2027.
+I'm looking for **full-stack or backend engineering roles** in Central Ohio or remotely in the U.S. I can start part time in January 2027 or full time in May 2027.
 
 ## Selected work
 
 ### [MacroMesh](https://github.com/TyCodes101/calorie-compass) · Web and iOS
 
-What happens if you log a meal and then say “make that two eggs”? I built MacroMesh so you can review the foods it found, correct a single portion and see where each estimate came from. On the backend, I use idempotency keys and database constraints to prevent duplicate meals when a save is retried.
+I wanted to log a meal the same way I'd describe it to a friend. If I type “two eggs and toast” and then change it to three eggs, the toast should stay put. I wrote regression tests for corrections like that and added database constraints so retrying a save doesn't log the same meal twice.
 
 **TypeScript, Next.js, SwiftUI, PostgreSQL, Prisma, OpenAI API** · [Architecture](https://github.com/TyCodes101/calorie-compass/blob/main/docs/architecture.md)
 
@@ -22,7 +22,7 @@ My uncle needed a way to manage inventory and buyer offers for his vintage motor
 
 ### [IncidentOps](https://github.com/TyCodes101/incidentops) · Security incident management
 
-I built a demo where analysts can turn suspicious login patterns into cases and track each investigation through resolution. The API enforces role permissions and records who changed each case. The demo uses fictional data.
+I used fictional login records to build a tool for investigating security incidents. An analyst can flag a series of failed logins, open a case and see who’s worked on it. The API checks what each person is allowed to change.
 
 **Python, FastAPI, React, TypeScript, Docker** · [Live demo](https://incidentops-public-demo.vercel.app)
 
