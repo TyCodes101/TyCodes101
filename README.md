@@ -32,6 +32,15 @@ I'm a **full-stack software engineer** in Columbus, Ohio. I work as a software d
 My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a nutrition app for web and iOS. I built the SwiftUI client and the TypeScript API it shares with the web app. To keep retries from logging a meal twice, I paired idempotency keys with unique constraints in PostgreSQL. I also built the inventory and offer system for [JJC’s Vintage Bikes](https://tylercox.dev/work/jjcs-vintage-bikes) and used Python and FastAPI to enforce role-based permissions in [IncidentOps](https://github.com/TyCodes101/incidentops), a security incident tracker.
 
 <p align="center">
+  <a href="https://calorie-compass-chi.vercel.app/">Open MacroMesh</a> &nbsp; · &nbsp;
+  <a href="https://incidentops-public-demo.vercel.app/">Try IncidentOps</a> &nbsp; · &nbsp;
+  <a href="https://tylercox.dev/resume">View résumé</a>
+</p>
+
+<details>
+<summary>MacroMesh tech stack and GitHub stats</summary>
+
+<p align="center">
   <a href="https://github.com/TyCodes101/calorie-compass" target="_blank"><img src="https://img.shields.io/badge/Repo-calorie--compass-6a5acd?style=for-the-badge&logo=github&logoColor=white&labelColor=23212f" alt="MacroMesh Repo"/></a>
   <img src="https://img.shields.io/badge/SwiftUI-iOS-4c2885?style=for-the-badge&logo=swift&logoColor=white&labelColor=23212f" alt="SwiftUI"/>
   <img src="https://img.shields.io/badge/Next.js-API-111827?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=23212f" alt="Next.js"/>
@@ -46,9 +55,7 @@ My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a
   <img src="https://img.shields.io/badge/TestFlight-iOS%20Beta-312e81?style=for-the-badge&logo=apple&logoColor=white&labelColor=23212f" alt="TestFlight"/>
 </p>
 
----
-
-## GitHub Analytics
+**GitHub stats**
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TyCodes101&theme=tokyonight" alt="GitHub Stats" />
@@ -58,10 +65,8 @@ My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=TyCodes101&theme=react-dark&hide_border=true" alt="Activity Graph"/>
 </p>
 
----
+</details>
 
 <div align="center">
-<i>Build for real people. Keep it simple. Test before shipping. Learn from every release.</i>
-<br/><br/>
 <img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=161730,291642,42309f,5f189a,2e38a5&height=90" alt="Capsule Render Footer"/>
 </div>
