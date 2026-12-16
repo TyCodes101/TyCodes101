@@ -37,6 +37,10 @@ My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a
   <a href="https://tylercox.dev/resume">View résumé</a>
 </p>
 
+<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/macromesh.png"><img width="100%" src="assets/macromesh.png" alt="MacroMesh: The web or iOS client sends a meal to the Next.js API for food matching. The user confirms portions before a save with duplicate protection in PostgreSQL." /></a>
+
+<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/incidentops.png"><img width="100%" src="assets/incidentops.png" alt="IncidentOps: Python flags five or more failed logins per account within ten minutes in a CSV. An analyst can open an incident and the FastAPI service records case history." /></a>
+
 <details>
 <summary>MacroMesh tech stack and GitHub stats</summary>
 
@@ -60,9 +64,6 @@ My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TyCodes101&theme=tokyonight" alt="GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TyCodes101&theme=tokyonight" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TyCodes101&theme=react-dark&hide_border=true" alt="Activity Graph"/>
 </p>
 
 </details>
