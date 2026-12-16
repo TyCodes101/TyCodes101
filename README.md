@@ -37,9 +37,9 @@ My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a
   <a href="https://tylercox.dev/resume">View résumé</a>
 </p>
 
-<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/59525b52eae90f1d0faa46602330944091f4643a/assets/macromesh.png"><img width="100%" src="https://raw.githubusercontent.com/TyCodes101/TyCodes101/59525b52eae90f1d0faa46602330944091f4643a/assets/macromesh.png" alt="MacroMesh save retry example. The first response is lost. Retrying with the same idempotency key returns HTTP 409 and the existing meal ID without a second insert." /></a>
+<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/macromesh-night.png"><img width="100%" src="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/macromesh-night.png" alt="MacroMesh: Describe a meal on web or iOS, match foods through the Next.js API, review portions, then save with duplicate protection in PostgreSQL." /></a>
 
-<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/59525b52eae90f1d0faa46602330944091f4643a/assets/incidentops.png"><img width="100%" src="https://raw.githubusercontent.com/TyCodes101/TyCodes101/59525b52eae90f1d0faa46602330944091f4643a/assets/incidentops.png" alt="IncidentOps example. At 09:12 five failures for one account fall inside the rolling ten-minute window. The 09:00 failure is excluded and the account is flagged for review." /></a>
+<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/incidentops-night.png"><img width="100%" src="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/incidentops-night.png" alt="IncidentOps: Python flags five or more failed logins for one account in ten minutes from a CSV. An analyst can open a case and FastAPI tracks changes." /></a>
 
 
 <details>
