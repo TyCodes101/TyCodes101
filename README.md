@@ -1,13 +1,8 @@
 <div align="center">
 
-<!-- Capsule Render Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=161730,291642,42309f,5f189a,2e38a5&height=170&section=header&text=Tyler%20Cox%20%E2%80%A2%20Software%20Engineer&fontColor=f4f4f5&fontSize=45&fontAlignY=40&animation=fadeIn&customColorList=purple,indigo,blue" alt="Tyler Cox Banner"/>
+<img src="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/tyler-skyline.svg" width="100%" alt="Tyler Cox, full-stack software engineer building MacroMesh in Columbus, Ohio" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&vCenter=true&width=740&lines=MacroMesh%3A+AI+Nutrition+App+I%E2%80%99m+Shipping+and+Maintaining;Ohio+State+CSE+Student+%7C+May+2027+Grad;SwiftUI+%7C+Next.js+%7C+TypeScript+%7C+OpenAI+API;Frontend+%2B+Backend+%2B+Mobile+%2B+Deployment" alt="Typing SVG" />
-
-<br/>
+<br/><br/>
 
 <!-- Badges -->
 <p align="center">
