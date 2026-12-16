@@ -17,10 +17,7 @@
   <a href="https://github.com/TyCodes101" target="_blank"><img src="https://img.shields.io/badge/GitHub-TyCodes101-24292f?style=for-the-badge&logo=github&logoColor=white&labelColor=23212f" alt="GitHub"/></a>
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TyCodes101&label=Profile+Views&color=4c2885&style=flat"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/static/v1?label=Based%20In&message=Columbus%2C%20Ohio&color=3e23c1&style=flat-square&logo=googlemaps" />
+  <img src="https://img.shields.io/static/v1?label=Based%20In&message=Columbus%2C%20Ohio&color=3e23c1&style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=23212f" width="280" alt="Based in Columbus, Ohio" />
 </p>
 
 </div>
