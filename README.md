@@ -37,9 +37,10 @@ My main project is [MacroMesh](https://github.com/TyCodes101/calorie-compass), a
   <a href="https://tylercox.dev/resume">View résumé</a>
 </p>
 
-<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/macromesh.png"><img width="100%" src="assets/macromesh.png" alt="MacroMesh: The web or iOS client sends a meal to the Next.js API for food matching. The user confirms portions before a save with duplicate protection in PostgreSQL." /></a>
+<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/macromesh.png"><img width="100%" src="assets/macromesh.png" alt="MacroMesh save retry example. The first response is lost. Retrying with the same idempotency key returns HTTP 409 and the existing meal ID without a second insert." /></a>
 
-<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/incidentops.png"><img width="100%" src="assets/incidentops.png" alt="IncidentOps: Python flags five or more failed logins per account within ten minutes in a CSV. An analyst can open an incident and the FastAPI service records case history." /></a>
+<a href="https://raw.githubusercontent.com/TyCodes101/TyCodes101/main/assets/incidentops.png"><img width="100%" src="assets/incidentops.png" alt="IncidentOps example. At 09:12 five failures for one account fall inside the rolling ten-minute window. The 09:00 failure is excluded and the account is flagged for review." /></a>
+
 
 <details>
 <summary>MacroMesh tech stack and GitHub stats</summary>
